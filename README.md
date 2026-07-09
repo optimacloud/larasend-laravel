@@ -1,3 +1,14 @@
+> **Note**: This is [optimacloud's](https://github.com/optimacloud) temporarily maintained fork of
+> [vijaythecoder/larasend-laravel](https://github.com/vijaythecoder/larasend-laravel). It adds
+> attachment support to the mail transport
+> ([upstream PR #1](https://github.com/vijaythecoder/larasend-laravel/pull/1)) and will be retired
+> in favour of upstream once the fix is merged. Install via a composer VCS repository pointing at
+> this fork:
+>
+> ```json
+> { "repositories": [ { "type": "vcs", "url": "https://github.com/optimacloud/larasend-laravel" } ] }
+> ```
+
 # Larasend Laravel
 
 Laravel mail transport and API client for [Larasend](https://emails.savvyagents.ai).
