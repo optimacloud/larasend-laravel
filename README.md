@@ -1,8 +1,11 @@
 > **Note**: This is [optimacloud's](https://github.com/optimacloud) temporarily maintained fork of
 > [vijaythecoder/larasend-laravel](https://github.com/vijaythecoder/larasend-laravel). It adds
 > attachment support to the mail transport
-> ([upstream PR #1](https://github.com/vijaythecoder/larasend-laravel/pull/1)) and will be retired
-> in favour of upstream once the fix is merged. Install via a composer VCS repository pointing at
+> ([upstream PR #1](https://github.com/vijaythecoder/larasend-laravel/pull/1)), wraps connection
+> failures and 5xx API errors in Symfony `TransportException` so failover/round-robin mailers can
+> engage (4xx rejections still fail fast), and surfaces the Larasend email `id` on the sent
+> message (`SentMessage::getMessageId()`). It will be retired in favour of upstream once the
+> fixes are merged. Install via a composer VCS repository pointing at
 > this fork:
 >
 > ```json
