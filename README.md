@@ -67,6 +67,19 @@ Clear cached configuration after changing mail settings:
 php artisan config:clear
 ```
 
+## Several mailers, several Larasend sources
+
+A mailer can set its own `api_key` (and `endpoint` or `timeout`) in `config/mail.php`. It then sends
+through the Larasend source that key belongs to, with that source's SES configuration set, while
+mailers without their own key keep using `LARASEND_API_KEY`:
+
+```php
+'larasend-marketing' => [
+    'transport' => 'larasend',
+    'api_key' => env('LARASEND_MARKETING_API_KEY'),
+],
+```
+
 ## Usage
 
 Use Laravel mail as usual:
